@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+state/schema/
+*.tmp
+New_VPS/
+.env
